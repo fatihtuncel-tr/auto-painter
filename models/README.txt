@@ -1,21 +1,23 @@
-AutoPainter Studio — Eğitilmiş AI Model Klasörü
-===============================================
+AutoPainter Studio — Pre-Trained AI Models Folder / Eğitilmiş AI Model Klasörü
+==============================================================================
 
-1) 👑 Usta Ressam (İnsan Gibi — 128×128 Uzman Modeller)
-   Google Colab'da `train_master_artist_colab.ipynb` notebook'unu çalıştırıp
-   eğittiğiniz uzman ağırlıklarını bu klasöre (`models/`) koyun:
+Quick 1-Click Download / Tek Tıkla Hazır Modelleri İndir:
+  Run `python download_models.py` (or double-click `modelleri_indir.bat`)
+  to automatically download and SHA-256 verify the official pre-trained weights
+  from GitHub Releases (`v1.0.0`):
 
-     models/master_portrait.pt   (Portre / Yüz Uzmanı)
-     models/master_landscape.pt  (Manzara / Arka Plan Uzmanı)
-     models/master_anime.pt      (Anime / İllüstrasyon Uzmanı)
-     models/master_base.pt       (Opsiyonel Ortak Temel Model)
+  1) Paint Transformer++ (64x64 — Mona Lisa Ultra & AI v2 Ultra):
+       models/artist_transformer.pt   (~19.4 MB)
 
-   AutoPainter Studio bu dosyaları otomatik algılar ve `👑 Usta Ressam` kartında ✓ ile gösterir.
-   Henüz eğitilmeyen dallarda mevcut `artist_transformer.pt` + GPU akış motoruyla çalışmaya devam eder!
+  2) Master Artist Specialists (128x128 — Human-Like Choreography):
+       models/master_portrait.pt      (~57.6 MB — Portrait / Face Specialist)
+       models/master_anime.pt         (~57.6 MB — Anime / Illustration Specialist)
+       models/master_landscape.pt     (Optional — train via Colab notebook)
+       models/master_base.pt          (Optional shared base checkpoint)
 
-2) 🧠 Klasik AI Ressam (64×64 Paint Transformer++ — Mona Lisa Motoru)
-   `train_artist_transformer_colab.ipynb` çıktısı:
-     models/artist_transformer.pt
+  3) Semantic Person / Background Segmentation (Auto-cached by ultralytics):
+       models/yolov8n-seg.pt
 
-3) 🎯 Semantik İnsan / Arka Plan Ayırıcı (Otomatik önbellek)
-     models/yolov8n-seg.pt
+Or train your own weights on free Google Colab GPUs using:
+  - `train_artist_transformer_colab.ipynb`
+  - `train_master_artist_colab.ipynb`
