@@ -1,0 +1,11 @@
+# Core desktop dependencies (CPU modes, Gallery Pro / Super Hybrid, Calibration & Win32 input)
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Optional — AI Ressam (Mona Lisa GPU / AI v2 Ultra) & Master Artist (128x128 Specialists)
+# For NVIDIA CUDA GPU acceleration, install the matching PyTorch CUDA wheel from https://pytorch.org/get-started/locally/
+# torch>=2.1.0
+
+# Optional — Semantic Foreground/Background Segmentation (Master Artist)
+# ultralytics>=8.0.0
