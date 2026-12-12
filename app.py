@@ -17,6 +17,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageGrab, ImageOps, ImageTk
 
+import i18n
 from ai_painter import (
     AI_QUALITY_PRESETS,
     build_ai_artist_plan,
@@ -309,6 +310,7 @@ class DrawingHUD:
 class AutoPainterApp:
     def __init__(self, root: tk.Tk):
         self.root = root
+        i18n.install()
         self.root.title("AutoPainter Studio — Otomatik Çizim Aracı (Paint & Roblox)")
         self.root.geometry("1220x800")
         self.root.minsize(1040, 700)
@@ -591,6 +593,7 @@ class AutoPainterApp:
             padx=10,
             pady=4,
         ).pack(side="right", padx=16, pady=10)
+        i18n.build_language_selector(header).pack(side="right")
 
         # Main 2-column body
         main = tk.Frame(self.root, bg=BG_DARK)
