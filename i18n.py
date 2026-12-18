@@ -19,12 +19,30 @@ LANGUAGES = {"tr": "Türkçe", "en": "English"}
 _SETTINGS_FILE = Path(__file__).resolve().parent / "profiles" / "language.txt"
 
 
+def _system_language() -> str:
+    """Windows display language: Turkish -> 'tr', anything else -> 'en'."""
+    try:
+        import ctypes
+
+        primary_id = ctypes.windll.kernel32.GetUserDefaultUILanguage() & 0x3FF
+        return "tr" if primary_id == 0x1F else "en"  # 0x1F = LANG_TURKISH
+    except (AttributeError, OSError):
+        pass  # not Windows
+    try:
+        import locale
+
+        return "tr" if (locale.getlocale()[0] or "").lower().startswith("tr") else "en"
+    except Exception:
+        return "en"
+
+
 def _load_language() -> str:
+    """The user's saved choice wins; on first launch follow the system language."""
     try:
         code = _SETTINGS_FILE.read_text(encoding="utf-8").strip()
     except OSError:
-        return "tr"
-    return code if code in LANGUAGES else "tr"
+        return _system_language()
+    return code if code in LANGUAGES else _system_language()
 
 
 _lang = _load_language()

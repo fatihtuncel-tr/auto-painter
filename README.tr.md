@@ -201,7 +201,7 @@ python app.py
 
 ## 📖 Adım Adım Nasıl Kullanılır?
 
-> *Uygulama Türkçe açılır; sağ üstteki dil listesinden **English** seçerek arayüzü İngilizceye çevirebilirsiniz (seçiminiz hatırlanır).*
+> *Sağ üstteki dil listesinden **Türkçe** ile **English** arasında geçiş yapabilirsiniz (seçiminiz hatırlanır). Aşağıdaki buton adları Türkçe arayüze göredir.*
 
 1. **Görsel Yükle:** `📂 Dosyadan Seç` ile dosya açın veya herhangi bir resmi kopyalayıp uygulamada **`Ctrl+V`** ile yapıştırın. Tek tıkla en iyi ayar için **`✨ En İyi Ayarı Otomatik Bul`** butonunu kullanabilirsiniz.
 2. **Tuval Alanı Seç:** `🎯 Ekrandan Tuval Alanı Seç` butonuna tıklayıp Roblox veya MS Paint tuvalinin köşesinden köşesine sürükleyin.

@@ -201,7 +201,7 @@ python app.py
 
 ## 📖 Quick Start Guide
 
-> *The app starts in Turkish — pick **English** in the language selector at the top-right corner (your choice is remembered). Button names below are the English labels; the [Turkish guide](README.tr.md) uses the Turkish ones.*
+> *Use the language selector at the top-right corner to switch between **English** and **Türkçe** — your choice is remembered. Button names below are the English labels; the [Turkish guide](README.tr.md) uses the Turkish ones.*
 
 1. **Load an image (`1. Load Image`):** click **`📂 Open File`** or paste any image from your clipboard with **`Ctrl+V`**. Click **`✨ Auto-Find Best Settings`** to let the app pick the settings for you.
 2. **Select the canvas (`2. Canvas Area`):** click **`🎯 Select Canvas Area on Screen`** and drag across your Roblox or MS Paint canvas.
