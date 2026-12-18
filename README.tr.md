@@ -45,9 +45,16 @@
 1. [**AutoPainterStudio-Windows.zip**](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip) dosyasını indirin (yaklaşık 80 MB) ve masaüstü gibi normal bir klasöre çıkarın.
 2. **`AutoPainterStudio.exe`** dosyasına çift tıklayın.
 
-> Uygulama imzalı olmadığı için Windows SmartScreen uyarı verebilir — **Ek bilgi → Yine de çalıştır** deyin. Taşınabilir sürüm CPU motorlarını içerir; GPU motorları için Seçenek B'yi kullanın.
+> Uygulama imzalı olmadığı için Windows SmartScreen uyarı verebilir — **Ek bilgi → Yine de çalıştır** deyin. Taşınabilir sürüm CPU motorlarını içerir. Kendi içinde paketli bağımsız bir uygulama olduğu için **bilgisayarınıza kendiniz kurduğunuz PyTorch'u kullanamaz** — GPU motorları için Seçenek B veya C'yi kullanın.
 
-### Seçenek B — Kaynaktan çalıştır (tüm motorlar)
+### Seçenek B — ⚡ Hızlı Kurulum (GPU dahil tüm motorlar) — Windows
+
+1. Bu projeyi **Code → Download ZIP** (yukarıdaki yeşil düğme) ile indirin ve **klasöre çıkarın** — sağ tık → *Tümünü ayıkla*; ZIP'in içinden çalıştırmayın. `C:\AutoPainter` gibi sade bir klasör en iyisidir (OneDrive olmasın).
+2. **`quick_install.bat`** dosyasına çift tıklayın.
+
+Python'u bulur (yoksa kurmayı önerir), özel bir ortam hazırlar, ekran kartınıza uygun PyTorch'u seçer (**NVIDIA varsa CUDA sürümü, yaklaşık 3 GB; NVIDIA yoksa küçük CPU sürümü**), hazır AI modellerini indirir ve masaüstüne **AutoPainter Studio** kısayolu koyar. Çoğu indirme olmak üzere 5–15 dakika sürer. Onarmak veya güncellemek için istediğiniz zaman yeniden çalıştırabilirsiniz.
+
+### Seçenek C — Kaynaktan çalıştır (geliştiriciler)
 
 > **Gereksinimler:** Windows 10/11 ve [Python 3.10+](https://www.python.org/downloads/) (kurulumda **Add python.exe to PATH** kutusunu işaretleyin).
 
@@ -166,11 +173,16 @@ pip install -r requirements.txt
 ```
 
 ### 2. (Opsiyonel) AI GPU Motorlarını Aktifleştirin (Mona Lisa & Usta Ressam)
-NVIDIA ekran kartınız varsa [pytorch.org](https://pytorch.org/get-started/locally/) üzerinden CUDA destekli PyTorch ve Ultralytics kurun:
+**Windows'ta en kolayı:** **`quick_install.bat`** dosyasına çift tıklayın (*2 Dakikada Dene → Seçenek B*). Ekran kartınıza uygun PyTorch'u seçer, 3. adımı da sizin yerinize yapar.
+
+**Elle kurulum:** PyTorch'u **ve** TorchVision'ı aynı adresten, ardından Ultralytics'i — bu sırayla — kurun:
 ```bash
-pip install torch --index-url https://download.pytorch.org/whl/cu124
+# NVIDIA RTX 20 / 30 / 40 / 50 (güncel sürücü):
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# NVIDIA kartınız yoksa bunun yerine  https://download.pytorch.org/whl/cpu  kullanın
 pip install ultralytics
 ```
+> ⚠️ Windows'ta düz `pip install torch` **yalnızca CPU** sürümünü kurar; Ultralytics'i önce kurmak da CUDA sürümünü CPU sürümüyle değiştirebilir. GTX 10 serisi ve daha eski kartlar için `cu128` yerine `cu126` kullanın.
 > *GPU'nuz yoksa da **Galeri Pro (Süper Hibrit %95)**, **Ressam Modu**, **Hızlı Akıllı Mod**, **Eskiz** ve **Piksel Izgara** tamamen CPU ile sorunsuz çalışır.*
 
 ### 3. Hazır Eğitilmiş AI Modellerini Tek Tıkla İndirin (`v1.0.0` Release)

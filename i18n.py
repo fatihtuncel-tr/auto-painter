@@ -220,6 +220,11 @@ def set_language(code: str, root: tk.Misc) -> None:
         pass
 
 
+def current_language() -> str:
+    """'tr' or 'en'."""
+    return _lang
+
+
 def build_language_selector(parent: tk.Misc) -> ttk.Combobox:
     combo = ttk.Combobox(parent, values=list(LANGUAGES.values()), state="readonly", width=8)
     combo.current(list(LANGUAGES).index(_lang))

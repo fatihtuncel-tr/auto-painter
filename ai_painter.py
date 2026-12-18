@@ -54,6 +54,7 @@ from image_processor import (
     fit_image_to_canvas,
     rgb_to_hex,
 )
+from runtime_info import torch_missing_status
 
 try:
     import torch
@@ -92,7 +93,7 @@ def has_trained_transformer(model_path: Optional[Path] = None) -> bool:
 def get_ai_status_text(model_path: Optional[Path] = None) -> Tuple[str, str]:
     """Return (status_text, hex_color) describing GPU & trained Paint Transformer++ availability."""
     if not TORCH_AVAILABLE:
-        return ("PyTorch bulunamadı (pip install torch gerekli)", "#f87171")
+        return (torch_missing_status(), "#f87171")
     has_model = has_trained_transformer(model_path)
     model_tag = "Hibrit: Paint Transformer++ + GPU Cila" if has_model else "GPU Bézier Motoru (Hazır • .pt Opsiyonel)"
     if torch.cuda.is_available():

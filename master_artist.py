@@ -66,6 +66,7 @@ from artist_engine import (
     run_selective_1px_hd_pass,
 )
 from gallery_painter import _extract_clean_vector_lineart
+from runtime_info import torch_missing_status
 from image_processor import (
     ColorLayer,
     DrawPlan,
@@ -301,7 +302,7 @@ def get_available_specialists() -> Dict[str, bool]:
 def get_master_status_text() -> Tuple[str, str]:
     """Return (status_text, hex_color) showing loaded specialist models & GPU availability."""
     if not TORCH_AVAILABLE:
-        return ("PyTorch bulunamadı (pip install torch gerekli)", "#f87171")
+        return (torch_missing_status(), "#f87171")
     avail = get_available_specialists()
 
     def _badge(name: str) -> str:

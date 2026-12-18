@@ -18,6 +18,7 @@ import numpy as np
 from PIL import Image, ImageGrab, ImageOps, ImageTk
 
 import i18n
+import runtime_info
 from ai_painter import (
     AI_QUALITY_PRESETS,
     build_ai_artist_plan,
@@ -1664,7 +1665,7 @@ class AutoPainterApp:
     def _on_ai_mode_toggled(self) -> None:
         if self.ai_mode_var.get() and not is_torch_available():
             self.ai_mode_var.set(False)
-            messagebox.showwarning("PyTorch Gerekli", "AI Ressam (GPU) modu için PyTorch CUDA kurulu olmalıdır.")
+            runtime_info.offer_torch_install("AI Ressam (GPU) modu")
             return
         self._cancel_background_jobs(cancel_opt=True, cancel_ai=True)
         self._cpu_plan_key = None
@@ -1681,7 +1682,7 @@ class AutoPainterApp:
     def _on_master_mode_toggled(self) -> None:
         if self.master_mode_var.get() and not is_torch_available():
             self.master_mode_var.set(False)
-            messagebox.showwarning("PyTorch Gerekli", "Usta Ressam modu için PyTorch kurulu olmalıdır.")
+            runtime_info.offer_torch_install("Usta Ressam modu")
             return
         self._cancel_background_jobs(cancel_opt=True, cancel_ai=True)
         self._cpu_plan_key = None
@@ -3038,7 +3039,7 @@ class AutoPainterApp:
             return
         is_gallery_req = bool(self.gallery_mode_var.get())
         if (not is_gallery_req) and not is_torch_available():
-            messagebox.showwarning("PyTorch Gerekli", "AI Ressam (GPU) modu için PyTorch CUDA kurulu olmalıdır.")
+            runtime_info.offer_torch_install("Usta Ressam modu" if self.master_mode_var.get() else "AI Ressam (GPU) modu")
             return
         mode = self.mode_var.get()
         if mode == "palette" and not self.palette:

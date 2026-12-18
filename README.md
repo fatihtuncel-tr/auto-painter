@@ -45,9 +45,16 @@
 1. Download [**AutoPainterStudio-Windows.zip**](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip) (about 80 MB) and extract it to a normal folder such as your Desktop.
 2. Double-click **`AutoPainterStudio.exe`**.
 
-> Windows SmartScreen may warn because the app is not code-signed — click **More info → Run anyway**. The portable build includes the CPU engines; use Option B for the GPU engines.
+> Windows SmartScreen may warn because the app is not code-signed — click **More info → Run anyway**. The portable build includes the CPU engines. It is a self-contained app, so it **cannot use a PyTorch you installed yourself** — for the GPU engines use Option B or C.
 
-### Option B — Run from source (all engines)
+### Option B — ⚡ Quick Install (all engines, incl. GPU) — Windows
+
+1. Download this project with **Code → Download ZIP** (green button above) and **extract it** — right-click → *Extract All*, don't run it from inside the ZIP. A simple folder such as `C:\AutoPainter` is best (not OneDrive).
+2. Double-click **`quick_install.bat`**.
+
+It finds Python (and offers to install it if it is missing), builds a private environment, picks the right PyTorch for your graphics card (**NVIDIA → CUDA build, about 3 GB; no NVIDIA card → small CPU build**), downloads the pre-trained AI models and adds an **AutoPainter Studio** shortcut to your desktop. Expect 5–15 minutes, mostly downloading. Run it again any time to repair or update.
+
+### Option C — Run from source (developers)
 
 > **Requirements:** Windows 10/11 and [Python 3.10+](https://www.python.org/downloads/) (tick **Add python.exe to PATH** in the installer).
 
@@ -166,11 +173,16 @@ pip install -r requirements.txt
 ```
 
 ### 2. (Optional) Enable AI GPU Engines (Mona Lisa Ultra & Master Artist)
-Install PyTorch (with CUDA from [pytorch.org](https://pytorch.org/get-started/locally/) if you have an NVIDIA GPU) and Ultralytics:
+**Easiest on Windows:** double-click **`quick_install.bat`** (see *Try It in 2 Minutes → Option B*). It picks the right PyTorch for your graphics card and also takes care of step 3.
+
+**By hand:** install PyTorch **and** TorchVision from the same index, then Ultralytics — in this order:
 ```bash
-pip install torch --index-url https://download.pytorch.org/whl/cu124
+# NVIDIA RTX 20 / 30 / 40 / 50 (current driver):
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# no NVIDIA card:  use  https://download.pytorch.org/whl/cpu  instead
 pip install ultralytics
 ```
+> ⚠️ A plain `pip install torch` gives a **CPU-only** build on Windows, and installing Ultralytics first can replace a CUDA build with a CPU one. GTX 10-series and older cards need `cu126` instead of `cu128`.
 > *No GPU? No problem! **Gallery Pro (Super Hybrid 95%)**, **Artist Mode**, **Fast & Smart**, **Sketch**, and **Pixel Grid** all run fast on CPU alone.*
 
 ### 3. Download Pre-Trained AI Weights (1-Click — Verified SHA-256)
@@ -253,7 +265,10 @@ auto-painter/
 ├── autopainter.spec                       # PyInstaller recipe for the portable Windows build
 ├── .github/workflows/                     # CI: build check on every push, release zip on version tags
 ├── download_models.py                     # 1-click SHA-256 verified pre-trained model downloader (v1.0.0)
+├── quick_install.bat / quick_install.py   # ⚡ One-click setup: Python env + GPU-matched PyTorch + models + shortcut
 ├── baslat.bat / modelleri_indir.bat       # One-click Windows launchers
+├── runtime_info.py                        # Portable-exe vs. source detection and the "PyTorch missing" hints
+├── tests/                                 # Unit tests (run in CI)
 ├── requirements.txt                       # Python dependencies
 ├── train_artist_transformer_colab.ipynb   # Google Colab notebook — 64×64 Paint Transformer++
 ├── train_master_artist_colab.ipynb        # Google Colab notebook — 128×128 Master Specialists

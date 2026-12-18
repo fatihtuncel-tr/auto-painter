@@ -4,7 +4,9 @@ numpy>=1.24.0
 Pillow>=10.0.0
 
 # Optional — AI Ressam (Mona Lisa GPU / AI v2 Ultra) & Master Artist (128x128 Specialists)
-# For NVIDIA CUDA GPU acceleration, install the matching PyTorch CUDA wheel from https://pytorch.org/get-started/locally/
+# Easiest on Windows: double-click quick_install.bat - it picks the PyTorch build that matches your graphics card.
+# By hand (NVIDIA RTX): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# (a plain `pip install torch` gives a CPU-only build on Windows)
 # torch>=2.1.0
 
 # Optional — Semantic Foreground/Background Segmentation (Master Artist)
