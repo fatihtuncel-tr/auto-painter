@@ -8,7 +8,7 @@
 [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Rehber-e11d48?style=for-the-badge)](README.tr.md)
 
 [![GitHub Stars](https://img.shields.io/github/stars/fatihtuncel-tr/auto-painter?style=flat-square&logo=github&color=f59e0b)](https://github.com/fatihtuncel-tr/auto-painter/stargazers)
-[![Latest Release](https://img.shields.io/github/v/release/fatihtuncel-tr/auto-painter?style=flat-square&color=10b981&label=Pre-Trained%20Models)](https://github.com/fatihtuncel-tr/auto-painter/releases/tag/v1.0.0)
+[![Download](https://img.shields.io/github/v/release/fatihtuncel-tr/auto-painter?style=flat-square&color=10b981&label=Download)](https://github.com/fatihtuncel-tr/auto-painter/releases/latest)
 [![Build](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml/badge.svg)](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d6?style=flat-square&logo=windows&logoColor=white)
@@ -31,6 +31,7 @@
 
 - 🏆 **#1 on the Roblox DMPgram weekly leaderboard** — proof below
 - 🎮 Works in **Roblox** (Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate), **MS Paint**, **Skribbl.io** and **Gartic Phone**
+- 📦 **One-click portable app** — no Python needed ([download for Windows](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip))
 - 🖥️ **No GPU required** — the CPU engines already paint full-color pictures; an NVIDIA GPU unlocks the AI engines
 - 🌍 **English and Türkçe interface** — switch any time from the top-right corner
 - 🆓 Free and open source ([MIT](LICENSE))
@@ -38,6 +39,15 @@
 **Under the hood:** instead of raster-scanning like an inkjet printer, AutoPainter Studio paints like a human artist — broad **Imprimatura** underpainting, curved **Paint Transformer++** Bézier strokes, translucent **Opacity Glazing** and crisp micro-details — in **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, MS Paint, Skribbl.io & Gartic Phone**.
 
 ## 🚀 Try It in 2 Minutes
+
+### Option A — Portable app (no Python needed)
+
+1. Download [**AutoPainterStudio-Windows.zip**](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip) (about 80 MB) and extract it to a normal folder such as your Desktop.
+2. Double-click **`AutoPainterStudio.exe`**.
+
+> Windows SmartScreen may warn because the app is not code-signed — click **More info → Run anyway**. The portable build includes the CPU engines; use Option B for the GPU engines.
+
+### Option B — Run from source (all engines)
 
 > **Requirements:** Windows 10/11 and [Python 3.10+](https://www.python.org/downloads/) (tick **Add python.exe to PATH** in the installer).
 

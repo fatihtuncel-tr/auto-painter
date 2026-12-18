@@ -8,7 +8,7 @@
 [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Rehber-e11d48?style=for-the-badge)](README.tr.md)
 
 [![GitHub Stars](https://img.shields.io/github/stars/fatihtuncel-tr/auto-painter?style=flat-square&logo=github&color=f59e0b)](https://github.com/fatihtuncel-tr/auto-painter/stargazers)
-[![Latest Release](https://img.shields.io/github/v/release/fatihtuncel-tr/auto-painter?style=flat-square&color=10b981&label=Haz%C4%B1r%20Modeller)](https://github.com/fatihtuncel-tr/auto-painter/releases/tag/v1.0.0)
+[![Download](https://img.shields.io/github/v/release/fatihtuncel-tr/auto-painter?style=flat-square&color=10b981&label=%C4%B0ndir)](https://github.com/fatihtuncel-tr/auto-painter/releases/latest)
 [![Build](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml/badge.svg)](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d6?style=flat-square&logo=windows&logoColor=white)
@@ -31,6 +31,7 @@
 
 - 🏆 **Roblox DMPgram haftalık liderlik tablosunda 1.** — kanıtı aşağıda
 - 🎮 **Roblox** (Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate), **MS Paint**, **Skribbl.io** ve **Gartic Phone** içinde çalışır
+- 📦 **Tek tıkla taşınabilir uygulama** — Python gerekmez ([Windows için indir](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip))
 - 🖥️ **GPU şart değil** — CPU motorları zaten tam renkli resim çizer; NVIDIA ekran kartı yapay zeka motorlarını açar
 - 🌍 **Türkçe ve İngilizce arayüz** — sağ üst köşeden istediğiniz an değiştirin
 - 🆓 Ücretsiz ve açık kaynak ([MIT](LICENSE))
@@ -38,6 +39,15 @@
 **Kaputun altında:** klasik botlar görseli yazıcı gibi satır satır tarar. AutoPainter Studio ise önce geniş **Imprimatura** alt boyayı atar; ardından kavisli **Paint Transformer++** Bézier darbeleri, yarı saydam **Opaklık Glazing** geçişleri ve keskin mikro detaylarla — **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate, MS Paint, Skribbl.io ve Gartic Phone** içinde — gerçek bir ressam gibi boyar.
 
 ## 🚀 2 Dakikada Dene
+
+### Seçenek A — Taşınabilir uygulama (Python gerekmez)
+
+1. [**AutoPainterStudio-Windows.zip**](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip) dosyasını indirin (yaklaşık 80 MB) ve masaüstü gibi normal bir klasöre çıkarın.
+2. **`AutoPainterStudio.exe`** dosyasına çift tıklayın.
+
+> Uygulama imzalı olmadığı için Windows SmartScreen uyarı verebilir — **Ek bilgi → Yine de çalıştır** deyin. Taşınabilir sürüm CPU motorlarını içerir; GPU motorları için Seçenek B'yi kullanın.
+
+### Seçenek B — Kaynaktan çalıştır (tüm motorlar)
 
 > **Gereksinimler:** Windows 10/11 ve [Python 3.10+](https://www.python.org/downloads/) (kurulumda **Add python.exe to PATH** kutusunu işaretleyin).
 
