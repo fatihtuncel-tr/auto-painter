@@ -66,6 +66,7 @@ except Exception:
     nn = None  # type: ignore
     F = None  # type: ignore
     TORCH_AVAILABLE = False
+    DifferentiableBezierRenderer = None  # type: ignore  # keeps CPU-only installs importable
 
 
 MODELS_DIR = Path(__file__).resolve().parent / "models"
