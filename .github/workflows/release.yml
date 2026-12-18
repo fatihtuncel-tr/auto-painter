@@ -29,5 +29,7 @@ jobs:
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
+          name: AutoPainter Studio ${{ github.ref_name }}
           files: AutoPainterStudio-Windows.zip
+          body_path: .github/release-notes.md
           generate_release_notes: true
