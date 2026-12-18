@@ -33,7 +33,7 @@
 - 🎮 Works in **Roblox** (Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate), **MS Paint**, **Skribbl.io** and **Gartic Phone**
 - 📦 **One-click portable app** — no Python needed ([download for Windows](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip))
 - 🖥️ **No GPU required** — the CPU engines already paint full-color pictures; an NVIDIA GPU unlocks the AI engines
-- 🌍 **English and Türkçe interface** — switch any time from the top-right corner
+- 🌍 **English and Türkçe interface** — starts in your Windows language, switch any time from the top-right corner
 - 🆓 Free and open source ([MIT](LICENSE))
 
 **Under the hood:** instead of raster-scanning like an inkjet printer, AutoPainter Studio paints like a human artist — broad **Imprimatura** underpainting, curved **Paint Transformer++** Bézier strokes, translucent **Opacity Glazing** and crisp micro-details — in **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, MS Paint, Skribbl.io & Gartic Phone**.

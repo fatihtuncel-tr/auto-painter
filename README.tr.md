@@ -33,7 +33,7 @@
 - 🎮 **Roblox** (Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate), **MS Paint**, **Skribbl.io** ve **Gartic Phone** içinde çalışır
 - 📦 **Tek tıkla taşınabilir uygulama** — Python gerekmez ([Windows için indir](https://github.com/fatihtuncel-tr/auto-painter/releases/latest/download/AutoPainterStudio-Windows.zip))
 - 🖥️ **GPU şart değil** — CPU motorları zaten tam renkli resim çizer; NVIDIA ekran kartı yapay zeka motorlarını açar
-- 🌍 **Türkçe ve İngilizce arayüz** — sağ üst köşeden istediğiniz an değiştirin
+- 🌍 **Türkçe ve İngilizce arayüz** — Windows dilinizle açılır, sağ üst köşeden istediğiniz an değiştirin
 - 🆓 Ücretsiz ve açık kaynak ([MIT](LICENSE))
 
 **Kaputun altında:** klasik botlar görseli yazıcı gibi satır satır tarar. AutoPainter Studio ise önce geniş **Imprimatura** alt boyayı atar; ardından kavisli **Paint Transformer++** Bézier darbeleri, yarı saydam **Opaklık Glazing** geçişleri ve keskin mikro detaylarla — **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate, MS Paint, Skribbl.io ve Gartic Phone** içinde — gerçek bir ressam gibi boyar.
