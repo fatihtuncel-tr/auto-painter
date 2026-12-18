@@ -2,19 +2,20 @@
 
 # 🎨 AutoPainter Studio
 
-**Roblox Çizim Oyunları ve MS Paint için Yapay Zeka Destekli, İnsan Eli Hissiyatında Otomatik Ressam**
+**Roblox çizim oyunları ve MS Paint için otomatik ressam — herhangi bir resmi, insan eli gibi kavisli fırça darbeleriyle otomatik olarak tabloya çevirir.**
 
 [![English](https://img.shields.io/badge/Language-English-0284c7?style=for-the-badge)](README.md)
 [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Rehber-e11d48?style=for-the-badge)](README.tr.md)
 
 [![GitHub Stars](https://img.shields.io/github/stars/fatihtuncel-tr/auto-painter?style=flat-square&logo=github&color=f59e0b)](https://github.com/fatihtuncel-tr/auto-painter/stargazers)
 [![Latest Release](https://img.shields.io/github/v/release/fatihtuncel-tr/auto-painter?style=flat-square&color=10b981&label=Haz%C4%B1r%20Modeller)](https://github.com/fatihtuncel-tr/auto-painter/releases/tag/v1.0.0)
+[![Build](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml/badge.svg)](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d6?style=flat-square&logo=windows&logoColor=white)
 ![PyTorch CUDA](https://img.shields.io/badge/AI-PyTorch%20%2F%20CUDA-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)
 
-*Yatay yazıcı gibi satır satır tarayan botların aksine; **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate, MS Paint, Skribbl.io ve Gartic Phone** içinde tuvali **kalın alt boyadan ince mikro detaylara** doğru kavisli Bézier fırça darbeleri, yarı saydam opaklık geçişleri (glazing) ve insan ressam koreografisiyle boyayan gelişmiş masaüstü aracı.*
+*Yazıcı gibi satır satır tarayan robotik botların aksine; geniş alt boyadan ince detaya, gerçek bir ressam gibi katman katman boyar.*
 
 <br/>
 
@@ -23,6 +24,31 @@
 <sub><i><b>Mona Lisa Ultra</b> GPU motorunun gerçek çıktısı — boş beyaz tuvalden son dokunuşa kadar sıfır yatay yazıcı taramasıyla kavisli boyama.</i></sub>
 
 </div>
+
+---
+
+## ✨ Bir Bakışta
+
+- 🏆 **Roblox DMPgram haftalık liderlik tablosunda 1.** — kanıtı aşağıda
+- 🎮 **Roblox** (Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate), **MS Paint**, **Skribbl.io** ve **Gartic Phone** içinde çalışır
+- 🖥️ **GPU şart değil** — CPU motorları zaten tam renkli resim çizer; NVIDIA ekran kartı yapay zeka motorlarını açar
+- 🌍 **Türkçe ve İngilizce arayüz** — sağ üst köşeden istediğiniz an değiştirin
+- 🆓 Ücretsiz ve açık kaynak ([MIT](LICENSE))
+
+**Kaputun altında:** klasik botlar görseli yazıcı gibi satır satır tarar. AutoPainter Studio ise önce geniş **Imprimatura** alt boyayı atar; ardından kavisli **Paint Transformer++** Bézier darbeleri, yarı saydam **Opaklık Glazing** geçişleri ve keskin mikro detaylarla — **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate, MS Paint, Skribbl.io ve Gartic Phone** içinde — gerçek bir ressam gibi boyar.
+
+## 🚀 2 Dakikada Dene
+
+> **Gereksinimler:** Windows 10/11 ve [Python 3.10+](https://www.python.org/downloads/) (kurulumda **Add python.exe to PATH** kutusunu işaretleyin).
+
+```bash
+git clone https://github.com/fatihtuncel-tr/auto-painter.git
+cd auto-painter
+pip install -r requirements.txt
+python app.py
+```
+
+Git yok mu? Bu sayfada **Code → Download ZIP** ile indirip klasöre çıkarın, o klasörde bir terminal açıp son iki komutu çalıştırın. Sonra aşağıdaki "Adım Adım Nasıl Kullanılır?" bölümünü izleyin. İsteğe bağlı GPU motorları ve hazır modeller için kurulum bölümüne bakın.
 
 ---
 
@@ -164,6 +190,8 @@ python app.py
 ---
 
 ## 📖 Adım Adım Nasıl Kullanılır?
+
+> *Uygulama Türkçe açılır; sağ üstteki dil listesinden **English** seçerek arayüzü İngilizceye çevirebilirsiniz (seçiminiz hatırlanır).*
 
 1. **Görsel Yükle:** `📂 Dosyadan Seç` ile dosya açın veya herhangi bir resmi kopyalayıp uygulamada **`Ctrl+V`** ile yapıştırın. Tek tıkla en iyi ayar için **`✨ En İyi Ayarı Otomatik Bul`** butonunu kullanabilirsiniz.
 2. **Tuval Alanı Seç:** `🎯 Ekrandan Tuval Alanı Seç` butonuna tıklayıp Roblox veya MS Paint tuvalinin köşesinden köşesine sürükleyin.

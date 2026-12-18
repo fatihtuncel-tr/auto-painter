@@ -2,19 +2,20 @@
 
 # 🎨 AutoPainter Studio
 
-**AI-Powered Roblox Auto Painter & MS Paint Auto Draw — Mona Lisa GPU Bézier Engine, Opacity Glazing & Human-Like Brushwork**
+**The auto painter for Roblox drawing games & MS Paint — turn any picture into a painting automatically, with human-like curved brush strokes.**
 
 [![English](https://img.shields.io/badge/Language-English-0284c7?style=for-the-badge)](README.md)
 [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Rehber-e11d48?style=for-the-badge)](README.tr.md)
 
 [![GitHub Stars](https://img.shields.io/github/stars/fatihtuncel-tr/auto-painter?style=flat-square&logo=github&color=f59e0b)](https://github.com/fatihtuncel-tr/auto-painter/stargazers)
 [![Latest Release](https://img.shields.io/github/v/release/fatihtuncel-tr/auto-painter?style=flat-square&color=10b981&label=Pre-Trained%20Models)](https://github.com/fatihtuncel-tr/auto-painter/releases/tag/v1.0.0)
+[![Build](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml/badge.svg)](https://github.com/fatihtuncel-tr/auto-painter/actions/workflows/build.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d6?style=flat-square&logo=windows&logoColor=white)
 ![PyTorch CUDA](https://img.shields.io/badge/AI-PyTorch%20%2F%20CUDA-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)
 
-*Forget robotic horizontal printer-scanline drawing bots. **AutoPainter Studio** paints like a real human artist—layering broad **Imprimatura** underpainting, curved **Paint Transformer++** Bézier strokes, translucent **Opacity Glazing**, and crisp micro-details in **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, MS Paint, Skribbl.io & Gartic Phone**.*
+*No more robotic printer-style scanlines: it layers broad underpainting, curved brush strokes and fine details, like a real artist.*
 
 <br/>
 
@@ -23,6 +24,31 @@
 <sub><i>Real GPU output from the <b>Mona Lisa Ultra</b> engine — painting from blank canvas to finished artwork via curved coarse → fine brushwork (0 horizontal scanlines).</i></sub>
 
 </div>
+
+---
+
+## ✨ At a Glance
+
+- 🏆 **#1 on the Roblox DMPgram weekly leaderboard** — proof below
+- 🎮 Works in **Roblox** (Free Draw, DMPgram, Speed Draw, Starving Artists, Draw & Donate), **MS Paint**, **Skribbl.io** and **Gartic Phone**
+- 🖥️ **No GPU required** — the CPU engines already paint full-color pictures; an NVIDIA GPU unlocks the AI engines
+- 🌍 **English and Türkçe interface** — switch any time from the top-right corner
+- 🆓 Free and open source ([MIT](LICENSE))
+
+**Under the hood:** instead of raster-scanning like an inkjet printer, AutoPainter Studio paints like a human artist — broad **Imprimatura** underpainting, curved **Paint Transformer++** Bézier strokes, translucent **Opacity Glazing** and crisp micro-details — in **Roblox Free Draw, DMPgram, Speed Draw, Starving Artists, MS Paint, Skribbl.io & Gartic Phone**.
+
+## 🚀 Try It in 2 Minutes
+
+> **Requirements:** Windows 10/11 and [Python 3.10+](https://www.python.org/downloads/) (tick **Add python.exe to PATH** in the installer).
+
+```bash
+git clone https://github.com/fatihtuncel-tr/auto-painter.git
+cd auto-painter
+pip install -r requirements.txt
+python app.py
+```
+
+No git? Use **Code → Download ZIP** on this page, unzip it, open a terminal in that folder and run the last two commands. Then follow the Quick Start Guide below. For the optional GPU engines and pre-trained models, see the Installation section.
 
 ---
 
@@ -165,19 +191,17 @@ python app.py
 
 ## 📖 Quick Start Guide
 
-> *Note: The desktop UI labels are currently in Turkish ([full Turkish guide here](README.tr.md)). Follow these 5 steps:*
+> *The app starts in Turkish — pick **English** in the language selector at the top-right corner (your choice is remembered). Button names below are the English labels; the [Turkish guide](README.tr.md) uses the Turkish ones.*
 
-1. **Load Image (`1. Görsel Yükle`):** Click **`📂 Dosyadan Seç`** or paste any image straight from your clipboard with **`Ctrl+V`**. Click **`✨ En İyi Ayarı Otomatik Bul`** to auto-optimize settings.
-2. **Select Canvas (`2. Tuval Alanı`):** Click **`🎯 Ekrandan Tuval Alanı Seç`** and drag across your Roblox or MS Paint canvas.
-3. **Calibrate Colors (`3. Çizim Modu`):**
-   - **🔢 `#HEX` (Highest fidelity for Roblox & Win11 Paint):** Pick `1. Open Picker` → `2. HEX Box` → `3. Confirm/Close (X)`, then verify with **`🧪 Test (Kırmızı)`**.
-   - **🎡 Color Wheel:** Select the wheel box + brightness bar and run the test.
-   - **🎨 Auto Palette:** Scan a grid (`Izgara Tara`) or click swatches one by one (`Tek Tek Renk Tıkla`).
-   - **🧩 Semi-Auto Layers:** Pauses per color, copies `#HEX` to clipboard, and paints when you press **`F9`**.
-4. **Calibrate Brush & Tools (`4. Hız, Kalite & Roblox Ayarları`):**
-   - Pick your game's brush slider with **`🖌️ Çubuk Seç`**, then click **`🎯 Otomatik Ölç`** to auto-build the brush LUT.
-   - *(Optional for Gallery Pro)* Calibrate **`💧 Opaklık`** (Opacity), **`👆 Leke`** (Smudge), **`🪄 Lasso`**, and **`🖌️ Fırça`** (Brush).
-5. **Save Profile & Paint (`5. Kalibrasyon Profilleri`):** Save your calibration once per game, choose **`Roblox 60 / 144 / 240 FPS`**, hit **`▶ ÇİZİMİ BAŞLAT`**, focus your game during the 3-second countdown, and watch it paint!
+1. **Load an image (`1. Load Image`):** click **`📂 Open File`** or paste any image from your clipboard with **`Ctrl+V`**. Click **`✨ Auto-Find Best Settings`** to let the app pick the settings for you.
+2. **Select the canvas (`2. Canvas Area`):** click **`🎯 Select Canvas Area on Screen`** and drag across your Roblox or MS Paint canvas.
+3. **Calibrate colors (`3. Drawing Mode`):**
+   - **🔢 Auto `#HEX` (best fidelity for Roblox & Win11 Paint):** pick `1. Open Window` → `2. HEX Box*` → `3. OK / Close (X/OK)`, then verify with **`🧪 Test (Red)`**.
+   - **🎡 Color Wheel:** select the wheel (`1. Select Color Wheel*`) and the brightness bar (`2. Select Brightness Bar*`), then run **`🧪 Test (Yellow → Blue)`**.
+   - **🎨 Auto Palette:** teach the app the fixed color boxes with `Scan Grid` or `🖱️ Click Colors One by One`.
+   - **🧩 Color Layers (semi-auto):** pauses before each color and copies its `#HEX`; pick the color, press **`F9`**, and that layer is painted.
+4. **Calibrate brush & tools (`4. Speed, Quality & Roblox`):** pick your game's brush slider with **`🖌️ Select Bar`**, then **`🎯 Auto Measure`** builds the brush table automatically. *(Optional for Gallery Pro: `💧 Opacity Bar`, `👆 Smudge`, `🪄 Lasso`, `🖌️ Brush`.)*
+5. **Save a profile & paint (`5. Calibration Profiles`):** save the calibration once per game, choose **`Roblox 60 / 144 / 240 FPS`**, press **`▶ START DRAWING`**, click into your game during the 3-second countdown and watch it paint!
 
 ---
 
@@ -215,6 +239,9 @@ auto-painter/
 ├── win_input.py                           # Win32 SendInput mouse/keyboard engine & Roblox-safe dragging
 ├── overlays.py                            # Full-screen region/point pickers & click-through Ghost Preview
 ├── profiles.py                            # Save/load per-game calibration profiles
+├── i18n.py / i18n_en.py                   # English ⇄ Türkçe interface switch (display-only translation)
+├── autopainter.spec                       # PyInstaller recipe for the portable Windows build
+├── .github/workflows/                     # CI: build check on every push, release zip on version tags
 ├── download_models.py                     # 1-click SHA-256 verified pre-trained model downloader (v1.0.0)
 ├── baslat.bat / modelleri_indir.bat       # One-click Windows launchers
 ├── requirements.txt                       # Python dependencies
